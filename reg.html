@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+	<link rel="stylesheet" href="reg.css">
+	<script src="reg.js" defer></script>
+	<title>reg</title>
+</head>
+<body>
+	<div class="main">
+	    <div class="login-form" id="login-form">
+	        <form action="#">
+	           <div class="input-box">
+				 <input type="text" name="username" required placeholder="اسم المستخدم">
+				<i class="fa-solid fa-user"></i>
+			   </div>
+			   <div class="input-box">
+				<input type="password" name="password" required minlength="6" placeholder="كلمة السر">
+				<i class="fa-solid fa-lock"></i>
+			   </div>
+			   <div class="forgot-link">
+				<a href="#"><p>هل نسيت كلمة السر؟</p></a>
+			   </div>
+			   <div class="log-btn">
+				<input class="btn" type="submit" value="أدخل">
+			   </div>
+	        </form>
+	    </div>
+	    <div class="register-form" id="register-form">
+	        <form action="#">
+				<div class="input-box">
+					<input type="text" name="username" required placeholder="اسم المستخدم">
+					<i class="fa-solid fa-user"></i>
+			</div>
+			<div class="input-box">
+				<input type="email" name="email" required placeholder="البريد الالكتروني">
+				<i class="fa-solid fa-envelope"></i>
+			</div>
+			<div class="input-box">
+				<input type="tel" name="phone_num" required placeholder="رقم الهاتف">
+				<i class="fa-solid fa-phone"></i>
+			</div>
+			<div class="input-box">
+				<input type="password" name="password" required placeholder="كلمة السر">
+				<i class="fa-solid fa-lock"></i>
+			</div>
+			<div class="reg-btn">
+				<input class="btn" type="submit" value="سجل الدخول">
+			</div>
+			</form>
+	    </div>
+	    <div class="register-ask" id="register-ask">
+	        <h1>!!مرحبا بعودتك</h1>
+			<p>ليس عندك حساب؟</p>
+			<div class="box-btn">
+				<button class="btn" id="createbtn">أنشئ حساب</button>
+			</div>
+	    </div>
+	    <div class="login-ask" id="login-ask">
+	        <h1>!!مرحبا بك</h1>
+			<p>لديك حساب يالفعل؟</p>
+			<div class="box-btn">
+				<button class="btn" id="backbtn">سجل الدخول</button>
+			</div>
+	    </div>
+	</div>
+</body>
+
+</html>

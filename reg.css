@@ -1,0 +1,209 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body{
+    width: 100%;
+    min-height: 100vh;
+    background-image: url(rep.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main{
+    position: relative;
+    width: 850px;
+    height: 550px;
+    background-color: white;
+    margin: 20px;
+    overflow: hidden;
+    border-radius: 30px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
+}
+
+.login-form{
+    position: absolute;
+    z-index: 9;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    left: 0;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: 0.6s ease-in-out;
+}
+
+.login-form.hide{
+    left: 50%;
+    z-index: 4;
+    opacity: 0;
+    transition: 0.6s ease-in-out;
+}
+
+.register-form{
+    position: absolute;
+    height: 100%;
+    width: 50%;
+    display: flex;
+    left: 0;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+    opacity: 0;
+    transition: 0.6s ease-in-out;
+}
+
+.register-form.visible{
+    position: absolute;
+    opacity: 1;
+    z-index: 9;
+    left: 50%;
+    transition: 0.6s ease-in-out;
+}
+
+.register-ask{
+    position: absolute;
+    height: 100%;
+    width: 50%;
+    z-index: 10;
+    background-color:  #2e86de;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px 0 0 30px;
+    opacity: 1;
+    transition: 0.6s ease-in-out;
+}
+
+.register-ask h1{
+    font-weight: 600;
+    font-size: 46px;
+}
+
+.register-ask p{
+    color: #111111;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.register-ask .box-btn .btn{
+    width: 120px;
+    height: 40px;
+    background-color: white;
+}
+
+.register-ask.hide{
+    right: 50%;
+    opacity: 0;
+    z-index: 5;
+    transition: 0.6s ease-in-out;
+}
+
+.login-ask{
+    position: absolute;
+    height: 100%;
+    width: 50%;
+    background-color: #2e86de;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    left: 50%;
+    opacity: 0;
+    z-index: 2;
+    transition: 0.6s ease-in-out;
+}
+
+.login-ask h1{
+    font-weight: 600;
+    font-size: 46px;
+}
+
+.login-ask p{
+    color: #111111;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.login-ask .box-btn .btn{
+    width: 120px;
+    height: 40px;
+    background-color: white;
+}
+
+.login-ask.visible{
+    position: absolute;
+    left: 0;
+    border-radius: 0 30px 30px 0;
+    transition: 0.6s ease-in-out;
+    opacity: 1;
+    z-index: 10;
+}
+
+
+.input-box{
+    position: relative;
+    margin: 20px 0 ;
+}
+
+.input-box input{
+    width: 300px;
+    padding: 15px 15px 15px 30px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    background-color: #eee;
+    color: #333;
+    font-weight: 600;
+}
+
+input::placeholder{
+    text-align: right;
+    color: black;
+}
+
+input:focus{
+    border: 3px solid #2e86de ;
+
+}
+.box-btn{
+    margin: 20px 0;
+}
+
+.btn{
+    width: 100%;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background-color: #eee;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.forgot-link{
+    text-align: right;
+    margin: 25px 0 15px;
+}
+
+.forgot-link a{
+    color: black;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+i{
+    position: absolute;
+    left: 0;
+    font-size: small;
+    transform: translate(50%,120%)
+}
